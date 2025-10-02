@@ -1,0 +1,190 @@
+*{
+    font-size: 20px;
+
+}
+/* h1{
+    color: red;
+    text-align: center;
+}
+
+.one{
+    width: 300px;
+    height: 200px;
+    background: #7114ce;
+    margin: 10px;
+    padding: 20px;
+    display: inline-block;
+
+}
+.one p{
+    text-align: justify;
+}
+.two{
+    width: 100px;
+    height: 200px;
+    background: #ce1414;
+    margin: 10px;
+    padding: 20px;
+    display: inline;
+    float: left;
+}
+.two p{
+    text-align: justify;
+}
+.three{
+    width: 300px;
+    height: 200px;
+    background: #14ce84;
+    margin: 10px;
+    padding: 20px;
+    display: block;
+}
+.three p{
+    text-align: justify;
+} */
+
+#BD h1{
+    color: brown;
+    margin-left: 220px;
+}
+.flag1{
+    width: 400px;
+    height: 200px;
+    border: 1px solid black;
+    margin: 20px 80px;
+    background: green;
+    position: relative;
+    
+    
+}
+.circle{
+    width: 100px;
+    height: 100px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.vertical{
+    border: 2px solid black;
+    height: 500px;
+    position: absolute;
+    top: 0;
+}
+.box{
+    width: 100px;
+    height: 50px;
+    background: hsl(0, 28%, 51%);
+    position: absolute;
+    top: 500px;
+    left: -50px;
+}
+.flag2{
+    width: 400px;
+    height: 200px;
+    border: 1px solid black;
+    position: relative;
+    float: right;
+    top: -220px;
+    left: -50px;
+
+}
+.box1{
+    width: 400px;
+    height: 100px;
+    background: red;
+    position: absolute;
+}
+#ID h1{
+    color: brown;
+    position: absolute;
+    top: 0;
+    left: 80%;
+    
+}
+#GR{
+    margin-top: 350px;
+}
+#GR h1{
+    color: brown;
+    margin-left: 220px;
+}
+.flag3{
+    width: 400px;
+    height: 200px;
+    border: 1px solid black;
+    position: relative;
+    margin: 40px 80px;
+    margin-left: 80px;
+}
+.box2{
+    width: 400px;
+    height: 66.6px;
+    background: black;
+}
+.box3{
+    width: 400px;
+    height: 66.6px;
+    background: red;
+}
+.box4{
+    width: 400px;
+    height: 66.6px;
+    background: yellow;
+
+}
+#IT h1{
+    color: brown;
+    position: absolute;
+    top: 78%;
+    left: 80%;
+}
+.flag4{
+    width: 400px;
+    height: 200px;
+    border: 1px solid black;
+    position: relative;
+    top: -240px;
+    left: -50px;
+    float: right;
+   
+}
+.box5{
+    width: 133.33px;
+    height: 200px;
+    background: green;
+    float: left;
+}
+.box6{
+    width: 133.33px;
+    height: 200px;
+    background: white;
+    float: left;
+}
+.box7{
+    width: 133.33px;
+    height: 200px;
+    background: red;
+    float: left;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
